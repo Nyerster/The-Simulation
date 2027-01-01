@@ -1,0 +1,21 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_glass_bottle": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": "minecraft:glass_bottle" }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    ["has_glass_bottle"]
+  ],
+  "rewards": {
+    "recipes": [
+      "project_null:stabilizer"
+    ]
+  }
+}
