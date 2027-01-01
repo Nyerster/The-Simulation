@@ -1,9 +1,0 @@
-{
-  "model": {
-    "type": "minecraft:special",
-    "base": "project_null:item/stabilizer",
-    "model": {
-      "type": "geckolib:geckolib"
-    }
-  }
-}
